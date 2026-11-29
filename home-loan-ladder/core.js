@@ -147,17 +147,18 @@
   }
 
   function evaluate(product, s){
-    var t = tierFor(product, s.lvr);
-    if(!t) return { available:false, maxLvr:productMaxLvr(product) };
     var lmiRate = (s.scheme && product.schemeLender===selectedLender) ? 0 : lmiPct(s.lvr, s.baseLoan);
     var lmi = s.baseLoan * lmiRate/100;
     var loan = s.baseLoan + (s.capLmi ? lmi : 0);
+    var pricingLvr = product.lvrIncludesLmi ? loan / s.price * 100 : s.lvr;
+    var t = tierFor(product, pricingLvr);
+    if(!t) return { available:false, maxLvr:productMaxLvr(product), pricingLvr:pricingLvr };
     var t80 = tierFor(product, 80);
     var annual = product.annualFee||0, upfront = product.upfrontFee||0;
     var i5 = interestOver(loan, t.rate, s.term, 60);
     var iFull = interestOver(loan, t.rate, s.term, s.term*12);
     return {
-      available:true, tier:t, rate:t.rate, comp:t.comp,
+      available:true, pricingLvr:pricingLvr, tier:t, rate:t.rate, comp:t.comp,
       lmi:lmi, lmiRate:lmiRate, loan:loan,
       payment: repayment(loan, t.rate, s.term, s.perYear),
       stepBp: (t80 && s.lvr>80) ? Math.round((t.rate - t80.rate)*100) : 0,
