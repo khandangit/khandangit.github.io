@@ -84,7 +84,7 @@
 
     /* ---- ladder ---- */
     $('ladderHd').textContent = (P.fixed ? 'Fixed rate' : 'Variable rate') + ' by LVR tier — highlighted row is yours at '
-      + s.lvr.toFixed(1) + '% LVR';
+      + (ev.pricingLvr ?? s.lvr).toFixed(1) + '% pricing LVR';
     var ladder = $('ladder'); ladder.innerHTML = '';
     var rates = P.tiers.map(function(t){ return t.rate; });
     var lo = Math.min.apply(null, rates), hi = Math.max.apply(null, rates), span = Math.max(0.01, hi-lo);
@@ -96,7 +96,8 @@
         c.innerHTML = '<span>80% LVR — LMI territory below</span>';
         ladder.appendChild(c); cliffDrawn = true;
       }
-      var active = (s.lvr <= t.max + 1e-9) && (idx===0 || s.lvr > prev);
+      var activeLvr = ev.pricingLvr ?? s.lvr;
+      var active = (activeLvr <= t.max + 1e-9) && (idx===0 || activeLvr > prev);
       var row = document.createElement('div');
       row.className = 'rung' + (active ? ' active' : '');
       row.innerHTML = '<span class="tier"></span><span class="bar"><i style="width:'
