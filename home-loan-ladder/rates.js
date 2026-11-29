@@ -16,24 +16,24 @@
       lowDeposit:"November 2026 variable-rate increase of 0.25 percentage points has been applied to the previous tier rates as an indicative estimate. Product-specific new-customer discounts and comparison rates require confirmation from the lender. LMI and government guarantee eligibility must be confirmed separately."
     },
     {
-      id:"macquarie", name:"Macquarie", asOf:"19 Oct 2026",
+      id:"macquarie", name:"Macquarie", asOf:"19 Nov 2026 (variable rate card; fixed rates not refreshed)",
       products:[
-        { id:"basic", name:"Basic Home Loan", annualFee:0, upfrontFee:350,
+        { id:"basic", lvrIncludesLmi:true, name:"Basic Home Loan", annualFee:0, upfrontFee:350,
           blurb:"No ongoing fees, free redraw, no offset. $350 documentation fee at settlement.",
-          tiers:[{max:60,rate:6.29,comp:6.31},{max:70,rate:6.29,comp:6.31},{max:80,rate:6.34,comp:6.36},{max:90,rate:6.54,comp:6.57},{max:95,rate:7.34,comp:7.37}] },
-        { id:"offset", name:"Offset Home Loan", annualFee:248, upfrontFee:350,
+          tiers:[{max:60,rate:6.54,comp:6.57},{max:70,rate:6.54,comp:6.57},{max:80,rate:6.59,comp:6.62},{max:90,rate:6.79,comp:6.82},{max:95,rate:7.59,comp:7.62}] },
+        { id:"offset", lvrIncludesLmi:true, name:"Offset Home Loan", annualFee:248, upfrontFee:350,
           blurb:"Same interest rate as Basic, plus up to 10 offset accounts for a $248 annual facility fee.",
-          tiers:[{max:60,rate:6.29,comp:6.54},{max:70,rate:6.29,comp:6.54},{max:80,rate:6.34,comp:6.59},{max:90,rate:6.54,comp:6.79},{max:95,rate:7.34,comp:7.58}] },
-        { id:"fix3", name:"3-year Fixed (Basic)", annualFee:0, upfrontFee:350, fixed:true,
+          tiers:[{max:60,rate:6.54,comp:6.79},{max:70,rate:6.54,comp:6.79},{max:80,rate:6.59,comp:6.84},{max:90,rate:6.79,comp:7.03},{max:95,rate:7.59,comp:7.83}] },
+        { id:"fix3", lvrIncludesLmi:true, name:"3-year Fixed (Basic)", annualFee:0, upfrontFee:350, fixed:true,
           blurb:"Fixed for 3 years, then reverts to the variable rate then applying. Extra repayments capped at $10,000 a year.",
           tiers:[{max:70,rate:6.59,comp:6.40},{max:80,rate:6.64,comp:6.45},{max:95,rate:6.94,comp:7.25}] }
       ],
-      lowDeposit:"Macquarie Basic moves from 6.34% at 80% to 6.54% at 90% (+20 bp), then to 7.34% above 90%. Macquarie is not listed as a participating lender in the Australian Government 5% Deposit Scheme."
+      lowDeposit:"Macquarie Basic moves from 6.59% at 80% to 6.79% at 90% (+20 bp), then to 7.59% above 90%. LVR includes capitalised LMI; variable rate card effective 19 November 2026. Macquarie is not listed as a participating lender in the Australian Government 5% Deposit Scheme."
     },
     {
       id:"ing", name:"ING", asOf:"13 Nov 2026 (announced +0.25pp; tier estimates)",
       products:[
-        { id:"simplifier", name:"Mortgage Simplifier", annualFee:0, upfrontFee:350,
+        { id:"simplifier", lvrIncludesLmi:true, name:"Mortgage Simplifier", annualFee:0, upfrontFee:350,
           blurb:"No monthly or annual fees, unlimited extra repayments and redraw. No offset. $150,000 minimum total borrowings; $350 settlement fee.",
           tiers:[{max:60,rate:6.54,comp:null},{max:70,rate:6.54,comp:null},{max:80,rate:6.59,comp:null},{max:90,rate:6.74,comp:null},{max:95,rate:7.19,comp:null}] }
       ],
