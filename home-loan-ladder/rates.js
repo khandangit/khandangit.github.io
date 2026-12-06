@@ -49,31 +49,31 @@
       lowDeposit:"EconoME publishes a 30 bp step from 6.29% at 80% LVR to 6.59% at 90%, then a larger 70 bp step to 7.29% in the 90.01–95% band. ME announced a 0.25 percentage-point increase effective 3 October 2026; these tiers apply the announced increase to its prior published rate card. The product page states a maximum LVR of up to 95%. Rates are for new owner-occupier principal-and-interest lending and remain subject to ME's credit approval and valuation."
     },
     {
-      id:"cba", name:"CommBank", asOf:"13 Nov 2026 (announced +0.25pp; tier estimates)",
+      id:"cba", name:"CommBank", asOf:"13 Nov 2026 (Digi and Wealth Package verified 7 Dec; Simple indicative)",
       products:[
         { schemeLender:"cba", id:"digi", name:"Digi Home Loan", annualFee:0, upfrontFee:300,
           blurb:"Online only (no brokers), capped at 80% LVR. $300 establishment fee; no loan service fee or offset feature fee.",
-          tiers:[{max:60,rate:6.59,comp:null},{max:70,rate:6.62,comp:null},{max:80,rate:6.64,comp:null}] },
+          tiers:[{max:60,rate:6.59,comp:6.61},{max:70,rate:6.62,comp:6.64},{max:80,rate:6.64,comp:6.66}] },
         { schemeLender:"cba", id:"simple", name:"Simple Home Loan", annualFee:120, upfrontFee:300, feeNote:"$10/mo service fee",
           blurb:"Up to two offsets at no extra feature fee. $300 establishment fee and $10 monthly loan service fee from 1 October 2026.",
           tiers:[{max:60,rate:6.84,comp:null},{max:70,rate:6.89,comp:null},{max:80,rate:6.99,comp:null},{max:90,rate:7.29,comp:null},{max:95,rate:8.24,comp:null}] },
         { schemeLender:"cba", id:"svr", name:"Standard Variable + Wealth Package", annualFee:395, upfrontFee:0,
           blurb:"0.70% p.a. package discount already applied. Multiple offsets, splits, top-ups. $395 annual package fee.",
-          tiers:[{max:60,rate:6.84,comp:null},{max:70,rate:6.89,comp:null},{max:80,rate:6.99,comp:null},{max:90,rate:7.29,comp:null},{max:95,rate:8.24,comp:null}] },
+          tiers:[{max:60,rate:6.84,comp:7.21},{max:70,rate:6.89,comp:7.26},{max:80,rate:6.99,comp:7.36},{max:90,rate:7.29,comp:7.66},{max:95,rate:8.24,comp:8.60}] },
         { schemeLender:"cba", id:"fix2", name:"2-year Fixed + Wealth Package", annualFee:395, upfrontFee:0, fixed:true,
           blurb:"Fixed 2 years, then reverts to Standard Variable less the package discount. No offset while fixed.",
           tiers:[{max:95,rate:6.82,comp:8.38}] }
       ],
-      lowDeposit:"November 2026 variable-rate increase of 0.25 percentage points has been applied to the previous tier rates as an indicative estimate. Product-specific new-customer discounts and comparison rates require confirmation from the lender. LMI and government guarantee eligibility must be confirmed separately."
+      lowDeposit:"Digi and Standard Variable Wealth Package rates and comparison rates verified against official product pages on 7 December 2026. Simple rates remain indicative. LMI and government guarantee eligibility must be confirmed separately."
     },
     {
-      id:"anz", name:"ANZ", asOf:"13 Nov 2026 (announced +0.25pp; tier estimates)",
+      id:"anz", name:"ANZ", asOf:"13 Nov 2026 (official rate table checked 7 Dec)",
       products:[
         { schemeLender:"anz", id:"simplicity", name:"Simplicity PLUS", annualFee:0, upfrontFee:0,
           blurb:"No setup or ongoing fees, free redraw, no offset. Requires an eligible ANZ everyday or savings account. $50,000 minimum.",
-          tiers:[{max:60,rate:6.89,comp:null},{max:70,rate:6.94,comp:null},{max:80,rate:7.04,comp:null},{max:90,rate:7.59,comp:null},{max:95,rate:8.14,comp:null}] }
+          tiers:[{max:60,rate:6.89,comp:6.89},{max:70,rate:6.94,comp:6.94},{max:80,rate:7.04,comp:7.04},{max:90,rate:7.59,comp:7.59},{max:95,rate:8.14,comp:8.14}] }
       ],
-      lowDeposit:"November 2026 variable-rate increase of 0.25 percentage points has been applied to the previous tier rates as an indicative estimate. Product-specific new-customer discounts and comparison rates require confirmation from the lender. LMI and government guarantee eligibility must be confirmed separately."
+      lowDeposit:"Official ANZ Simplicity PLUS owner-occupier P&I rate and comparison-rate table checked 7 December 2026. LMI and government guarantee eligibility must be confirmed separately."
     },
     {
       id:"nab", name:"NAB", asOf:"13 Nov 2026 (announced +0.25pp; tier estimates)",
