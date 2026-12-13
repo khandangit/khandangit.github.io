@@ -4,19 +4,19 @@
      ============================================================ */
   var LENDERS = [
     {
-      id:"westpac", name:"Westpac", asOf:"13 Nov 2026 (announced +0.25pp; tier estimates)",
+      id:"westpac", name:"Westpac", asOf:"Official table checked 14 Dec 2026",
       products:[
         { schemeLender:"westpac", id:"flexi", name:"Flexi First Option (Online Offer)", annualFee:0, upfrontFee:100,
           blurb:"Online applications only, up to 80% LVR. No offset; excludes internal Westpac Group refinances. $100 document processing fee.",
-          tiers:[{max:70,rate:6.49,comp:null},{max:80,rate:6.59,comp:null}] },
+          tiers:[{max:70,rate:6.49,comp:6.50},{max:80,rate:6.59,comp:6.60}] },
         { schemeLender:"westpac", id:"flexiStd", name:"Flexi First Option (standard discount)", annualFee:0, upfrontFee:100,
           blurb:"Non-online discounted offer, including loans over 80% LVR. $100 document processing fee. LMI may apply.",
-          tiers:[{max:70,rate:6.94,comp:null},{max:80,rate:7.04,comp:null},{max:95,rate:7.34,comp:null}] }
+          tiers:[{max:70,rate:6.94,comp:6.95},{max:80,rate:7.04,comp:7.05},{max:95,rate:7.34,comp:7.35}] }
       ],
-      lowDeposit:"November 2026 variable-rate increase of 0.25 percentage points has been applied to the previous tier rates as an indicative estimate. Product-specific new-customer discounts and comparison rates require confirmation from the lender. LMI and government guarantee eligibility must be confirmed separately."
+      lowDeposit:"Official owner-occupier principal-and-interest new-loan rate table checked 14 December 2026. LMI and government guarantee eligibility must be confirmed separately."
     },
     {
-      id:"macquarie", name:"Macquarie", asOf:"19 Nov 2026 (variable rate card; fixed rates not refreshed)",
+      id:"macquarie", name:"Macquarie", asOf:"19 Nov 2026 variable card; fixed table checked 14 Dec",
       products:[
         { id:"basic", lvrIncludesLmi:true, name:"Basic Home Loan", annualFee:0, upfrontFee:350,
           blurb:"No ongoing fees, free redraw, no offset. $350 documentation fee at settlement.",
@@ -26,18 +26,18 @@
           tiers:[{max:60,rate:6.54,comp:6.79},{max:70,rate:6.54,comp:6.79},{max:80,rate:6.59,comp:6.84},{max:90,rate:6.79,comp:7.03},{max:95,rate:7.59,comp:7.83}] },
         { id:"fix3", lvrIncludesLmi:true, name:"3-year Fixed (Basic)", annualFee:0, upfrontFee:350, fixed:true,
           blurb:"Fixed for 3 years, then reverts to the variable rate then applying. Extra repayments capped at $10,000 a year.",
-          tiers:[{max:70,rate:6.59,comp:6.40},{max:80,rate:6.64,comp:6.45},{max:95,rate:6.94,comp:7.25}] }
+          tiers:[{max:70,rate:6.59,comp:6.79},{max:80,rate:6.69,comp:6.86}] }
       ],
       lowDeposit:"Macquarie Basic moves from 6.59% at 80% to 6.79% at 90% (+20 bp), then to 7.59% above 90%. LVR includes capitalised LMI; variable rate card effective 19 November 2026. Macquarie is not listed as a participating lender in the Australian Government 5% Deposit Scheme."
     },
     {
-      id:"ing", name:"ING", asOf:"13 Nov 2026 (announced +0.25pp; tier estimates)",
+      id:"ing", name:"ING", asOf:"Official table checked 14 Dec 2026",
       products:[
         { id:"simplifier", lvrIncludesLmi:true, name:"Mortgage Simplifier", annualFee:0, upfrontFee:350,
           blurb:"No monthly or annual fees, unlimited extra repayments and redraw. No offset. $150,000 minimum total borrowings; $350 settlement fee.",
-          tiers:[{max:60,rate:6.54,comp:null},{max:70,rate:6.54,comp:null},{max:80,rate:6.59,comp:null},{max:90,rate:6.74,comp:null},{max:95,rate:7.19,comp:null}] }
+          tiers:[{max:60,rate:6.49,comp:6.52},{max:70,rate:6.49,comp:6.52},{max:80,rate:6.54,comp:6.57},{max:90,rate:6.74,comp:6.77},{max:95,rate:7.19,comp:7.22}] }
       ],
-      lowDeposit:"November 2026 variable-rate increase of 0.25 percentage points has been applied to the previous tier rates as an indicative estimate. Product-specific new-customer discounts and comparison rates require confirmation from the lender. LMI and government guarantee eligibility must be confirmed separately."
+      lowDeposit:"Official owner-occupier principal-and-interest new-loan rate table checked 14 December 2026. LMI and government guarantee eligibility must be confirmed separately."
     },
     {
       id:"me", name:"ME Bank", asOf:"3 Oct 2026 (announced +0.25pp)",
@@ -49,14 +49,14 @@
       lowDeposit:"EconoME publishes a 30 bp step from 6.29% at 80% LVR to 6.59% at 90%, then a larger 70 bp step to 7.29% in the 90.01–95% band. ME announced a 0.25 percentage-point increase effective 3 October 2026; these tiers apply the announced increase to its prior published rate card. The product page states a maximum LVR of up to 95%. Rates are for new owner-occupier principal-and-interest lending and remain subject to ME's credit approval and valuation."
     },
     {
-      id:"cba", name:"CommBank", asOf:"13 Nov 2026 (Digi and Wealth Package verified 7 Dec; Simple indicative)",
+      id:"cba", name:"CommBank", asOf:"13 Nov 2026 (Simple verified 14 Dec; other variable products 7 Dec)",
       products:[
         { schemeLender:"cba", id:"digi", name:"Digi Home Loan", annualFee:0, upfrontFee:300,
           blurb:"Online only (no brokers), capped at 80% LVR. $300 establishment fee; no loan service fee or offset feature fee.",
           tiers:[{max:60,rate:6.59,comp:6.61},{max:70,rate:6.62,comp:6.64},{max:80,rate:6.64,comp:6.66}] },
         { schemeLender:"cba", id:"simple", name:"Simple Home Loan", annualFee:120, upfrontFee:300, feeNote:"$10/mo service fee",
           blurb:"Up to two offsets at no extra feature fee. $300 establishment fee and $10 monthly loan service fee from 1 October 2026.",
-          tiers:[{max:60,rate:6.84,comp:null},{max:70,rate:6.89,comp:null},{max:80,rate:6.99,comp:null},{max:90,rate:7.29,comp:null},{max:95,rate:8.24,comp:null}] },
+          tiers:[{max:60,rate:6.84,comp:6.98},{max:70,rate:6.89,comp:7.03},{max:80,rate:6.99,comp:7.13},{max:90,rate:7.29,comp:7.43},{max:95,rate:8.24,comp:8.38}] },
         { schemeLender:"cba", id:"svr", name:"Standard Variable + Wealth Package", annualFee:395, upfrontFee:0,
           blurb:"0.70% p.a. package discount already applied. Multiple offsets, splits, top-ups. $395 annual package fee.",
           tiers:[{max:60,rate:6.84,comp:7.21},{max:70,rate:6.89,comp:7.26},{max:80,rate:6.99,comp:7.36},{max:90,rate:7.29,comp:7.66},{max:95,rate:8.24,comp:8.60}] },
@@ -64,7 +64,7 @@
           blurb:"Fixed 2 years, then reverts to Standard Variable less the package discount. No offset while fixed.",
           tiers:[{max:95,rate:6.82,comp:8.38}] }
       ],
-      lowDeposit:"Digi and Standard Variable Wealth Package rates and comparison rates verified against official product pages on 7 December 2026. Simple rates remain indicative. LMI and government guarantee eligibility must be confirmed separately."
+      lowDeposit:"Digi and Standard Variable Wealth Package rates and comparison rates verified against official product pages on 7 December 2026. Simple rates and comparison rates verified 14 December 2026. LMI and government guarantee eligibility must be confirmed separately."
     },
     {
       id:"anz", name:"ANZ", asOf:"13 Nov 2026 (official rate table checked 7 Dec)",
@@ -76,16 +76,16 @@
       lowDeposit:"Official ANZ Simplicity PLUS owner-occupier P&I rate and comparison-rate table checked 7 December 2026. LMI and government guarantee eligibility must be confirmed separately."
     },
     {
-      id:"nab", name:"NAB", asOf:"13 Nov 2026 (announced +0.25pp; tier estimates)",
+      id:"nab", name:"NAB", asOf:"Base verified 14 Dec 2026; Tailored indicative",
       products:[
         { schemeLender:"nab", id:"base", name:"Base Variable Rate", annualFee:0, upfrontFee:0,
           blurb:"No application or ongoing fees. One published rate, not tiered by LVR — unusual among the majors.",
-          tiers:[{max:95,rate:6.94,comp:null}] },
+          tiers:[{max:95,rate:6.94,comp:6.94}] },
         { schemeLender:"nab", id:"tailored", name:"Tailored Variable + offset", annualFee:0, upfrontFee:0, indicative:true,
           blurb:"Rate individually negotiated. Shown at the ceiling of NAB's current published range for 60–70% LVR — an upper bound, not a quote.",
           tiers:[{max:70,rate:7.29,comp:null}] }
       ],
-      lowDeposit:"November 2026 variable-rate increase of 0.25 percentage points has been applied to the previous tier rates as an indicative estimate. Product-specific new-customer discounts and comparison rates require confirmation from the lender. LMI and government guarantee eligibility must be confirmed separately."
+      lowDeposit:"Base Variable rate and comparison rate verified 14 December 2026. Tailored pricing remains indicative. LMI and government guarantee eligibility must be confirmed separately."
     }
   ];
 
